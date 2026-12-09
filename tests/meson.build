@@ -32,6 +32,7 @@ unit_tests = [
   'color',
   'hexdump_empty',
   'linkage',
+  'log',
   'math',
   'str',
   'strdup',
