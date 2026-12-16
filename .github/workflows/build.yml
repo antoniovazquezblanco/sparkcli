@@ -25,7 +25,6 @@ jobs:
           - { name: "Windows x64 MSYS2", runner: windows-latest, os: Windows, shell: "msys2 {0}", werror: true }
           - { name: "Windows x64 VS", runner: windows-latest, os: Windows, shell: cmd, werror: false }
           - { name: "MacOS ARM", runner: macos-latest, os: MacOS, shell: bash, werror: true }
-          - { name: "MacOS x64", runner: macos-15-intel, os: MacOS, shell: bash, werror: true }
 
     name: Build on ${{ matrix.sys.name }}
     runs-on: ${{ matrix.sys.runner }}
